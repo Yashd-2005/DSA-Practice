@@ -40,6 +40,7 @@
 | [3718-smallest-missing-multiple-of-k](https://github.com/Yashd-2005/DSA-Practice/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Yashd-2005/DSA-Practice/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Yashd-2005/DSA-Practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Yashd-2005/DSA-Practice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Yashd-2005/DSA-Practice/tree/master/3875-construct-uniform-parity-array-i) |
 ## Math
 |  |
@@ -124,6 +125,7 @@
 | ------- |
 | [0053-maximum-subarray](https://github.com/Yashd-2005/DSA-Practice/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Yashd-2005/DSA-Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Yashd-2005/DSA-Practice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Yashd-2005/DSA-Practice/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 ## Recursion
 |  |
